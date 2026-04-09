@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "183168831816",
+    "project_id": "levellar-aca36",
+    "storage_bucket": "levellar-aca36.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:183168831816:android:23b259043c3c85b70aa37d",
+        "android_client_info": {
+          "package_name": "com.felinto.levellar"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "183168831816-4kmb5c92ckmkrbn4a8lbh0rdh6nq6nsb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.felinto.levellar",
+            "certificate_hash": "651ae862d3f44f832b31e4906e3b02441f32fdf9"
+          }
+        },
+        {
+          "client_id": "183168831816-tsv142abk052rsam3molm040n0j6cpvi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDupem6_DeOHWaLlsPgR6Zi2j2L0_-B2n8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "183168831816-tsv142abk052rsam3molm040n0j6cpvi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
